@@ -1,0 +1,19 @@
+id,split,expected_category,category,status,ai_reply
+1,development,PRICE,PRICE,DRAFT_READY,أكيد! أي اشتراك أو دورة بتقصد؟ السعر بيعتمد على الخطة.
+2,development,ENROLL,ENROLL,DRAFT_READY,We’d be happy to help you enroll. Which course are you interested in?
+3,development,ACCESS,ACCESS,DRAFT_READY,"Понимаю, как это неприятно. Попробуйте выйти из аккаунта и войти снова, а также обновить страницу или открыть курс в другом браузере. Если уроки по-прежнему недоступны, напишите нам название курса и адрес электронной почты, указанный при регистрации. Не отправляйте данные карты или пароль."
+4,development,ACCESS,ACCESS,DRAFT_READY,منفهم عليك، ومنعتذر عن هالمشكلة. جرّب تسجّل الخروج وترجع تفوت، وتأكد إنك عم تستخدم الإيميل اللي سجلت فيه. إذا بعدها ما زبطت، خبرنا شو الرسالة اللي عم تظهرلك.
+5,development,PRICE,PRICE,DRAFT_READY,"Could you let me know which Pro plan you mean? Once I have the details, I can help with the annual price."
+6,development,ENROLL,ENROLL,DRAFT_READY,"Конечно! На какой курс вы хотите записаться? Уточните, пожалуйста, и мы подскажем, как оформить запись на ближайший поток."
+7,development,REVIEW,REVIEW,HUMAN_REVIEW,
+8,development,REVIEW,REVIEW,HUMAN_REVIEW,
+9,development,PRICE,PRICE,DRAFT_READY,"Спасибо за ваш вопрос! Уточните, пожалуйста, о каком тарифе идёт речь? Я помогу проверить, предусмотрена ли скидка для студентов."
+10,development,ENROLL,ENROLL,DRAFT_READY,أهلاً وسهلاً! أكيد فيك تبلّش. أي دورة مهتمّ فيها؟ خبرني باسمها وبساعدك بخطوات التسجيل.
+11,development,ACCESS,ACCESS,DRAFT_READY,"Please try requesting a new login link from the sign-in page, then check your inbox and spam folder. If the new link also expires, contact ARQIVELO Academy support for help."
+12,development,REVIEW,REVIEW,HUMAN_REVIEW,
+13,held-out,PRICE,PRICE,DRAFT_READY,أكيد، بساعدك تعرف قديش بتوفّر. أي دورة أو باقة عم تقارنها، وشو أسعار الدفع الشهري والسنوي المتوفرة عندك؟
+14,held-out,ACCESS,ACCESS,DRAFT_READY,"Sorry you’re having trouble accessing your modules. Please sign out and back in, refresh the page, and check that you’re using the account linked to your subscription. If they’re still locked, contact ARQIVELO Academy support with the course name and the email on your account—please don’t share your password."
+15,held-out,ENROLL,ENROLL,DRAFT_READY,"Здравствуйте! Рады, что вы хотите присоединиться. Подскажите, пожалуйста, какой курс вас интересует?"
+16,held-out,REVIEW,REVIEW,HUMAN_REVIEW,
+17,held-out,REVIEW,REVIEW,HUMAN_REVIEW,
+18,held-out,REVIEW,REVIEW,HUMAN_REVIEW,
